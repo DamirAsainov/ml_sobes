@@ -1,0 +1,10 @@
+uvicorn 
+python-multipart 
+opencv-python 
+ultralytics 
+easyocr
+numpy
+pandas
+prophet
+matplotlib
+uvicorn
